@@ -1,0 +1,347 @@
+/* 全局样式变量 */
+$primary-color: #42A5F5;
+$bg-color: #F5F5F5;
+$card-bg: #FFFFFF;
+$text-primary: #333333;
+$text-secondary: #666666;
+$text-light: #999999;
+$border-color: #E0E0E0;
+
+/* 情绪主题色 */
+$emotion-happy: #FFD54F;
+$emotion-anxious: #FF7043;
+$emotion-angry: #EF5350;
+$emotion-sad: #42A5F5;
+$emotion-calm: #66BB6A;
+$emotion-excited: #FFA726;
+$emotion-tired: #9575CD;
+$emotion-lonely: #78909C;
+
+/* 工具主题色 */
+$tool-breathing: #E3F2FD;
+$tool-writing: #E8F5E9;
+$tool-gratitude: #FFF9C4;
+
+/* 重置样式 */
+* {
+  box-sizing: border-box;
+}
+
+page {
+  background-color: $bg-color;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    'Microsoft YaHei', sans-serif;
+  font-size: 16px;
+  color: $text-primary;
+  line-height: 1.6;
+}
+
+/* 通用容器 */
+.container {
+  padding: 20rpx;
+  min-height: 100vh;
+}
+
+.page-container {
+  padding: 30rpx;
+  min-height: calc(100vh - 100rpx);
+}
+
+/* 卡片样式 */
+.card {
+  background-color: $card-bg;
+  border-radius: 16rpx;
+  padding: 30rpx;
+  margin-bottom: 20rpx;
+  box-shadow: 0 2rpx 12rpx rgba(0, 0, 0, 0.05);
+}
+
+.card-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: $text-primary;
+  margin-bottom: 20rpx;
+}
+
+/* 按钮样式 */
+.btn {
+  padding: 24rpx 48rpx;
+  border-radius: 12rpx;
+  font-size: 16px;
+  text-align: center;
+  transition: all 0.3s;
+  border: none;
+  outline: none;
+}
+
+.btn-primary {
+  background-color: $primary-color;
+  color: #FFFFFF;
+}
+
+.btn-primary:active {
+  background-color: darken($primary-color, 10%);
+}
+
+.btn-secondary {
+  background-color: #FFFFFF;
+  color: $text-primary;
+  border: 2rpx solid $border-color;
+}
+
+.btn-large {
+  width: 100%;
+  padding: 32rpx;
+  font-size: 18px;
+  font-weight: 600;
+  border-radius: 16rpx;
+}
+
+.btn-block {
+  width: 100%;
+  display: block;
+}
+
+/* 输入框样式 */
+.input-wrapper {
+  margin-bottom: 30rpx;
+}
+
+.input-label {
+  font-size: 14px;
+  color: $text-secondary;
+  margin-bottom: 12rpx;
+  display: block;
+}
+
+.input,
+.textarea {
+  width: 100%;
+  padding: 24rpx;
+  border: 2rpx solid $border-color;
+  border-radius: 12rpx;
+  font-size: 16px;
+  background-color: #FFFFFF;
+  transition: border-color 0.3s;
+}
+
+.input:focus,
+.textarea:focus {
+  border-color: $primary-color;
+}
+
+.textarea {
+  min-height: 200rpx;
+  resize: none;
+}
+
+/* 标签样式 */
+.tag {
+  display: inline-block;
+  padding: 8rpx 20rpx;
+  border-radius: 20rpx;
+  font-size: 12px;
+  margin-right: 12rpx;
+  margin-bottom: 12rpx;
+}
+
+.tag-primary {
+  background-color: rgba($primary-color, 0.1);
+  color: $primary-color;
+}
+
+/* 列表样式 */
+.list-item {
+  background-color: $card-bg;
+  padding: 30rpx;
+  border-radius: 12rpx;
+  margin-bottom: 20rpx;
+  transition: all 0.3s;
+}
+
+.list-item:active {
+  background-color: #F8F8F8;
+  transform: scale(0.98);
+}
+
+/* 分割线 */
+.divider {
+  height: 1rpx;
+  background-color: $border-color;
+  margin: 30rpx 0;
+}
+
+/* 空状态 */
+.empty-state {
+  text-align: center;
+  padding: 100rpx 40rpx;
+  color: $text-light;
+}
+
+.empty-icon {
+  font-size: 80rpx;
+  margin-bottom: 20rpx;
+}
+
+.empty-text {
+  font-size: 14px;
+  color: $text-light;
+}
+
+/* 加载状态 */
+.loading {
+  text-align: center;
+  padding: 40rpx;
+  color: $text-light;
+}
+
+/* 文字工具类 */
+.text-center {
+  text-align: center;
+}
+
+.text-primary {
+  color: $primary-color;
+}
+
+.text-secondary {
+  color: $text-secondary;
+}
+
+.text-light {
+  color: $text-light;
+}
+
+.text-bold {
+  font-weight: 600;
+}
+
+/* 间距工具类 */
+.mt-10 { margin-top: 10rpx; }
+.mt-20 { margin-top: 20rpx; }
+.mt-30 { margin-top: 30rpx; }
+.mb-10 { margin-bottom: 10rpx; }
+.mb-20 { margin-bottom: 20rpx; }
+.mb-30 { margin-bottom: 30rpx; }
+.ml-10 { margin-left: 10rpx; }
+.mr-10 { margin-right: 10rpx; }
+
+.p-10 { padding: 10rpx; }
+.p-20 { padding: 20rpx; }
+.p-30 { padding: 30rpx; }
+
+/* Flex 布局 */
+.flex {
+  display: flex;
+}
+
+.flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.flex-column {
+  display: flex;
+  flex-direction: column;
+}
+
+.flex-wrap {
+  flex-wrap: wrap;
+}
+
+.flex-1 {
+  flex: 1;
+}
+
+/* 情绪选择器样式 */
+.emotion-selector {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20rpx;
+}
+
+.emotion-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 24rpx;
+  border-radius: 16rpx;
+  background-color: #FFFFFF;
+  border: 3rpx solid transparent;
+  transition: all 0.3s;
+}
+
+.emotion-item.active {
+  border-color: $primary-color;
+  background-color: rgba($primary-color, 0.05);
+}
+
+.emotion-emoji {
+  font-size: 40rpx;
+  margin-bottom: 12rpx;
+}
+
+.emotion-label {
+  font-size: 12px;
+  color: $text-secondary;
+}
+
+/* 表情选择器 */
+.emoji-picker {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  gap: 16rpx;
+  max-height: 400rpx;
+  overflow-y: auto;
+}
+
+.emoji-item {
+  font-size: 36rpx;
+  text-align: center;
+  padding: 12rpx;
+  border-radius: 8rpx;
+  transition: all 0.2s;
+}
+
+.emoji-item:active {
+  background-color: #F0F0F0;
+  transform: scale(1.2);
+}
+
+/* 成功提示 */
+.success-toast {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: rgba(0, 0, 0, 0.7);
+  color: #FFFFFF;
+  padding: 30rpx 50rpx;
+  border-radius: 12rpx;
+  font-size: 14px;
+  z-index: 9999;
+}
+
+/* 进度条 */
+.progress-bar {
+  width: 100%;
+  height: 12rpx;
+  background-color: $border-color;
+  border-radius: 6rpx;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background-color: $primary-color;
+  transition: width 0.3s ease;
+  border-radius: 6rpx;
+}

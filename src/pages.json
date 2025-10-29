@@ -1,0 +1,115 @@
+{
+  "easycom": {
+    "autoscan": true,
+    "custom": {
+      "^uni-(.*)": "@dcloudio/uni-ui/lib/uni-$1/uni-$1.vue"
+    }
+  },
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "情绪追踪",
+        "navigationBarBackgroundColor": "#F5F5F5",
+        "navigationBarTextStyle": "black",
+        "backgroundColor": "#F5F5F5"
+      }
+    },
+    {
+      "path": "pages/record/record",
+      "style": {
+        "navigationBarTitleText": "记录你的情绪",
+        "navigationBarBackgroundColor": "#F5F5F5",
+        "navigationBarTextStyle": "black"
+      }
+    },
+    {
+      "path": "pages/analysis/analysis",
+      "style": {
+        "navigationBarTitleText": "情绪分析",
+        "navigationBarBackgroundColor": "#F5F5F5",
+        "navigationBarTextStyle": "black"
+      }
+    },
+    {
+      "path": "pages/tools/tools",
+      "style": {
+        "navigationBarTitleText": "自助工具",
+        "navigationBarBackgroundColor": "#F5F5F5",
+        "navigationBarTextStyle": "black"
+      }
+    },
+    {
+      "path": "pages/history/history",
+      "style": {
+        "navigationBarTitleText": "我的记录",
+        "navigationBarBackgroundColor": "#F5F5F5",
+        "navigationBarTextStyle": "black"
+      }
+    },
+    {
+      "path": "pages/tools/breathing",
+      "style": {
+        "navigationBarTitleText": "呼吸训练",
+        "navigationBarBackgroundColor": "#E3F2FD",
+        "navigationBarTextStyle": "black"
+      }
+    },
+    {
+      "path": "pages/tools/writing",
+      "style": {
+        "navigationBarTitleText": "正念书写",
+        "navigationBarBackgroundColor": "#E8F5E9",
+        "navigationBarTextStyle": "black"
+      }
+    },
+    {
+      "path": "pages/tools/gratitude",
+      "style": {
+        "navigationBarTitleText": "感恩日记",
+        "navigationBarBackgroundColor": "#FFF9C4",
+        "navigationBarTextStyle": "black"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "情绪追踪",
+    "navigationBarBackgroundColor": "#F5F5F5",
+    "backgroundColor": "#F5F5F5"
+  },
+  "tabBar": {
+    "color": "#7A7E83",
+    "selectedColor": "#42A5F5",
+    "borderStyle": "black",
+    "backgroundColor": "#FFFFFF",
+    "iconWidth": "24px",
+    "fontSize": "12px",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "首页",
+        "iconPath": "static/tabbar/home.png",
+        "selectedIconPath": "static/tabbar/home-active.png"
+      },
+      {
+        "pagePath": "pages/analysis/analysis",
+        "text": "分析",
+        "iconPath": "static/tabbar/analysis.png",
+        "selectedIconPath": "static/tabbar/analysis-active.png"
+      },
+      {
+        "pagePath": "pages/tools/tools",
+        "text": "工具",
+        "iconPath": "static/tabbar/tools.png",
+        "selectedIconPath": "static/tabbar/tools-active.png"
+      },
+      {
+        "pagePath": "pages/history/history",
+        "text": "记录",
+        "iconPath": "static/tabbar/history.png",
+        "selectedIconPath": "static/tabbar/history-active.png"
+      }
+    ]
+  }
+}
